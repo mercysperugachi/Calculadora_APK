@@ -1,11 +1,8 @@
 import React from "react";
-import { Text, View } from "react-native";
-
+import CalculadoraScreen from "../src/screens/CalculadoraScreen"; 
 const CalculatorApp = () => {
   return (
-    <View>
-      <Text style={{ fontSize: 50, color: "white" }}>CalculatorApp</Text>
-    </View>
+    <CalculadoraScreen />
   );
 };
 
